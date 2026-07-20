@@ -22,7 +22,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy', 'curly', 'coily']
     },
     thumbnailPrompt: 'Ultra short clean buzz cut on a modern minimalist profile',
-    imageUrl: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'textured-crop',
@@ -34,7 +34,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy']
     },
     thumbnailPrompt: 'Modern textured crop fade haircut with forward blunt fringe',
-    imageUrl: 'https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'classic-pompadour',
@@ -46,7 +46,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy']
     },
     thumbnailPrompt: 'Sleek modern pompadour haircut with high top volume',
-    imageUrl: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1517832606589-715069745ed7?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'modern-quiff',
@@ -58,7 +58,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy', 'curly']
     },
     thumbnailPrompt: 'Casual upward swept quiff haircut with natural texture',
-    imageUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1618077360395-f3068be8e001?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'side-part-fade',
@@ -70,7 +70,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy']
     },
     thumbnailPrompt: 'Sharp classic side part hairstyle with clean taper fade',
-    imageUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'disconnected-undercut',
@@ -82,7 +82,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy']
     },
     thumbnailPrompt: 'Bold disconnected undercut with long brushed top',
-    imageUrl: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'french-crop',
@@ -94,7 +94,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy']
     },
     thumbnailPrompt: 'French crop cut with neat forward textured fringe',
-    imageUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'curly-fringe-fade',
@@ -106,7 +106,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['curly', 'coily']
     },
     thumbnailPrompt: 'Mid fade haircut showcasing natural curly top volume',
-    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'slicked-back-undercut',
@@ -118,7 +118,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy']
     },
     thumbnailPrompt: 'Sleek backward combed hair with precise side tapers',
-    imageUrl: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'man-bun-fade',
@@ -130,7 +130,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy', 'curly']
     },
     thumbnailPrompt: 'Top node bun hairstyle with clean drop fade',
-    imageUrl: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'pixie-cut',
@@ -238,7 +238,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['coily']
     },
     thumbnailPrompt: 'Full voluminous rounded natural Afro hairstyle',
-    imageUrl: 'https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'cornrow-braids',
@@ -274,7 +274,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy', 'curly']
     },
     thumbnailPrompt: 'Edgy modern textured mullet haircut',
-    imageUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'asymmetrical-pixie',
@@ -286,7 +286,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy']
     },
     thumbnailPrompt: 'Sleek side-swept asymmetrical pixie cut',
-    imageUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'shoulder-curly-shag',
@@ -298,7 +298,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['curly']
     },
     thumbnailPrompt: 'Shoulder length bouncy natural curly shag with fringe',
-    imageUrl: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'tapered-curly-cut',
@@ -310,7 +310,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['curly', 'coily']
     },
     thumbnailPrompt: 'Tapered sides with natural springy curly top',
-    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'medium-beach-waves',
@@ -322,7 +322,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['wavy', 'straight']
     },
     thumbnailPrompt: 'Effortless mid length beach wave hairstyle',
-    imageUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80'
   },
   {
     id: 'half-up-top-knot',
@@ -346,7 +346,7 @@ export const HAIRSTYLES: Hairstyle[] = [
       hairTypes: ['straight', 'wavy']
     },
     thumbnailPrompt: 'Crisp high fade with textured forward fringe',
-    imageUrl: 'https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80'
   }
 ];
 
