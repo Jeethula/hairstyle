@@ -217,11 +217,16 @@ export async function generateSingleVariation(
   variationPromptSuffix: string
 ): Promise<string> {
   const parsedPhoto = parseDataUrl(photo);
-  const prompt = `Modify the person's haircut in the provided photo to match this specific hairstyle: "${style.name}" (${style.description}).
-Keep the person's face, skin tone, facial features, and background completely recognizable and natural.
-Only replace their current hair with the "${style.name}" haircut.
-Angle & styling instruction: ${variationPromptSuffix}.
-Return a realistic high quality photo of the person with this hairstyle.`;
+  const prompt = `Task: Professional AI Hairstyle Try-On.
+Target Specific Haircut: "${style.name}"
+Haircut Description & Structure: ${style.description}
+Angle & Lighting View: ${variationPromptSuffix}.
+
+CRITICAL REQUIREMENTS FOR STYLING:
+1. Replace ONLY the hair on top, sides, and back of the person's head with the exact "${style.name}" haircut described (${style.description}).
+2. Ensure the haircut precisely matches the specific style "${style.name}". For example, if it is a side part, render a sharp defined lateral side part. If it is a buzz cut, render an ultra-short uniform buzz cut.
+3. Keep the person's face, eyes, nose, mouth, jawline, skin tone, facial hair, clothing, and background 100% natural and identical to the original photo.
+4. Output a high-definition photorealistic portrait with this haircut.`;
 
   const requestBody = {
     contents: [
@@ -321,7 +326,6 @@ export async function generateHairstylePreview(
         sideSuffix
       );
     } catch (err) {
-      // If second variation fails due to rate limit, reuse first or canvas fallback
       sideImage = frontImage;
     }
 
